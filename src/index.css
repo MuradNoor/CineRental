@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@utility primary {
+  color: #00d991;
+}
+
+@utility container {
+  padding: 1.25rem;
+  margin-inline: auto;
+}

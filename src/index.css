@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@utility primary {
+@utility primary-color {
   color: #00d991;
 }
 

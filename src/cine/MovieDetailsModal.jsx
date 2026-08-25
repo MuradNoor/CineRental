@@ -1,6 +1,6 @@
 import { getImgUrl } from "../utils/utility";
 
-const MovieDetailsModal = ({ movie, onClose }) => {
+const MovieDetailsModal = ({ movie, onClose, onAddCart }) => {
   return (
     <>
       <div className="fixed top-0 left-0 w-screen h-screen z-50 bg-black/60 backdrop-blur-sm">
@@ -28,9 +28,10 @@ const MovieDetailsModal = ({ movie, onClose }) => {
                 <a
                   className="bg-[#00d991] rounded-lg py-2 px-5 flex items-center justify-center gap-2 text-[#171923] font-semibold text-sm"
                   href="#"
+                  onClick={(e) => onAddCart(e, movie)}
                 >
                   <img src="./assets/tag.svg" alt="" />
-                  <span>{movie.price} | Add to Cart</span>
+                  <span>${movie.price} | Add to Cart</span>
                 </a>
                 <a
                   className="border border-[#74766F] rounded-lg py-2 px-5 flex items-center justify-center gap-2 text-[#6F6F6F] dark:text-gray-200 font-semibold text-sm"

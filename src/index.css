@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @utility primary-color {
-  color: #00d991;
+  background-color: #00d991;
 }
 
 @utility container {

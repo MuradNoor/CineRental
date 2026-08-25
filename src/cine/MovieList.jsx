@@ -1,5 +1,5 @@
 import { getAllMovies } from "../assets/data/data";
-import MovieCrad from "./MovieCrad";
+import MovieCard from "./MovieCard";
 
 const MovieList = () => {
   const movies = getAllMovies();
@@ -8,7 +8,7 @@ const MovieList = () => {
       <div className="content">
         <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-7">
           {movies.map((movie) => (
-            <MovieCrad key={movie.id} movie={movie} />
+            <MovieCard key={movie.id} movie={movie} />
           ))}
         </div>
       </div>

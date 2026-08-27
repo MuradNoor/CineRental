@@ -8,3 +8,8 @@
   padding: 1.25rem;
   margin-inline: auto;
 }
+
+@utility darkMode {
+  background-color: #171923;
+  color: #ffffff;
+}
